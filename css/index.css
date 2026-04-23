@@ -2,7 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Arial, sans-serif;
+  font-family: 'Segoe UI', Arial, sans-serif;
 }
 
 body {
@@ -14,33 +14,59 @@ body {
   background: linear-gradient(135deg, #667eea, #764ba2);
 }
 
+/* Número */
 h1 {
-  font-size: 70px;
-  margin-bottom: 25px;
+  font-size: 90px;
+  margin-bottom: 30px;
   color: #fff;
-  transition: 0.2s;
+  letter-spacing: 2px;
+  text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
 }
 
+/* Card dos botões */
 div {
-  background: #fff;
-  padding: 20px;
-  border-radius: 12px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  display: flex;
+  gap: 10px;
 }
 
+/* Botões */
 button {
-  padding: 10px 16px;
-  margin: 5px;
+  padding: 12px 18px;
   border: none;
-  border-radius: 8px;
-  background: #667eea;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #667eea, #5a67d8);
   color: #fff;
   font-weight: bold;
   cursor: pointer;
-  transition: 0.2s;
+  transition: all 0.2s ease;
 }
 
+/* Hover */
 button:hover {
-  background: #5a67d8;
-  transform: translateY(-1px);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Clique */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Cores específicas */
+#incrementar {
+  background: linear-gradient(135deg, #00c853, #00e676);
+}
+
+#decrementar {
+  background: linear-gradient(135deg, #d50000, #ff1744);
+}
+
+#zerar {
+  background: linear-gradient(135deg, #424242, #616161);
 }
